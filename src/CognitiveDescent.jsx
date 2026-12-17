@@ -14,7 +14,7 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 const CHAPTERS = [
   { id: "atlaslm", name: "AtlasLM", title: "Signal earns a source.", line: "Dense + lexical retrieval. Evidence before an answer.", status: "LIVE WORKBENCH", repo: "https://github.com/ReaperXD67/notebooklm-rag", color: "#d8ff4f", side: "left" },
   { id: "agent", name: "Autonomous Personal Agent", title: "Intent needs an owner.", line: "Explicit approval. Leased ownership. Recorded receipts.", status: "SELF-HOSTED LOCAL ALPHA", repo: "https://github.com/ReaperXD67/autonomous-personal-agent", color: "#8bb8ff", side: "right" },
-  { id: "karixmc", name: "KarixMC", title: "Trust crosses a boundary.", line: "Signed Paper activity. A delivery path that leaves a ledger.", status: "LIVE PRODUCT / VPS", repo: "https://github.com/ReaperXD67/MinePulse", color: "#ff673d", side: "left" },
+  { id: "karixmc", name: "KarixMC", title: "Trust crosses a boundary.", line: "Signed Paper activity. A delivery path that leaves a ledger.", status: "BACKUP DEMO", repo: "https://github.com/ReaperXD67/MinePulse", color: "#ff673d", side: "left" },
 ];
 
 class FlightBoundary extends Component {

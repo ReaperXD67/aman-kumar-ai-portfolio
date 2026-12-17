@@ -184,7 +184,7 @@ function InspectionInstrument({ project, previousProject, cinematicEntry = false
       <div className="xray-footer">
         <div className="xray-tech">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
         <div className="xray-project-links">
-          {project.live && <a href={project.live} target="_blank" rel="noreferrer">{project.id === "revive" ? "Try live prototype" : "Open live site"}<ArrowSquareOut size={18} /></a>}
+          {project.live && <a href={project.live} target="_blank" rel="noreferrer">{project.id === "revive" ? "Try live prototype" : project.id === "karixmc" ? "Open backup demo" : "Open live site"}<ArrowSquareOut size={18} /></a>}
           <a href={project.repo} target="_blank" rel="noreferrer">Inspect source<GithubLogo size={19} /></a>
         </div>
       </div>

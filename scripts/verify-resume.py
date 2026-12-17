@@ -33,7 +33,7 @@ EXPECTED_LINKS = {
     "https://github.com/ReaperXD67/autonomous-personal-agent",
     "https://notebooklm-rag-five.vercel.app",
     "https://github.com/ReaperXD67/notebooklm-rag",
-    "https://karixmc.pl",
+    "https://karixmc.vercel.app",
     "https://github.com/ReaperXD67/MinePulse",
     "https://aman-kumar-ai-portfolio.vercel.app/assets/micro1-certification.jpg",
 }

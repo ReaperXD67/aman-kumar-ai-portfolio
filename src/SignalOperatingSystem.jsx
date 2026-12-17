@@ -65,10 +65,10 @@ const FLAGSHIPS = [
   },
   {
     name: "MinePulse / KarixMC",
-    status: "PRODUCTION / VPS",
+    status: "BACKUP DEMO",
     summary: "A deployed Minecraft marketplace with signed game traffic, transactional ledgers, expiring delivery claims, durable plugin receipts, and encrypted backups.",
     proof: "PLAY → SIGN → VERIFY → REWARD",
-    href: "https://karixmc.pl",
+    href: "https://karixmc.vercel.app",
   },
 ];
 

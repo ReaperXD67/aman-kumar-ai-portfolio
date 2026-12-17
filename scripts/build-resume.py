@@ -21,7 +21,7 @@ AUTONOMOUS = "https://github.com/ReaperXD67/autonomous-personal-agent"
 ATLASLM = "https://github.com/ReaperXD67/notebooklm-rag"
 ATLASLM_LIVE = "https://notebooklm-rag-five.vercel.app"
 MINEPULSE = "https://github.com/ReaperXD67/MinePulse"
-MINEPULSE_LIVE = "https://karixmc.pl"
+MINEPULSE_DEMO = "https://karixmc.vercel.app"
 
 PAGE_W = 595.276
 PAGE_H = 841.89
@@ -50,6 +50,7 @@ class Project:
     source: str
     live: str | None
     bullets: tuple[str, ...]
+    live_label: str = "Live"
 
 
 PROJECTS = (
@@ -82,7 +83,8 @@ PROJECTS = (
         date="2026",
         stack="Next.js, TypeScript, Java, PostgreSQL, Redis, Prisma, Nginx",
         source=MINEPULSE,
-        live=MINEPULSE_LIVE,
+        live=MINEPULSE_DEMO,
+        live_label="Demo",
         bullets=(
             "Built and deployed a Next.js marketplace and Java Paper plugin for account linking, server-verified playtime rewards and in-game purchase delivery.",
             "Designed transactional ledgers and expiring purchase claims; persisted plugin receipts so a lost acknowledgement need not repeat a recorded delivery.",
@@ -243,7 +245,7 @@ def project_header(page: pymupdf.Page, y: float, project: Project) -> float:
     if project.live:
         draw_text(page, x, y, " | ", stack_size, color=MUTED)
         x += text_width(" | ", stack_size)
-        x += draw_link(page, x, y, "Live", project.live, stack_size)
+        x += draw_link(page, x, y, project.live_label, project.live, stack_size)
     draw_text(page, x, y, " | ", stack_size, color=MUTED)
     x += text_width(" | ", stack_size)
     draw_link(page, x, y, "Source", project.source, stack_size)
